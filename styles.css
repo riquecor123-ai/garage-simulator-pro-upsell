@@ -448,6 +448,41 @@ cakto-upsell-reject button:hover {
   color: #ffffff !important;
 }
 
+.direct-checkout {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.direct-checkout-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 520px;
+  padding: 13px 20px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(15, 120, 101, 0.75);
+  background-color: rgba(15, 120, 101, 0.14);
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.direct-checkout-link:hover {
+  background-color: var(--accent-green);
+  border-color: var(--accent-green);
+  transform: translateY(-1px);
+}
+
+.direct-checkout-link:focus-visible {
+  outline: 2px solid var(--accent-green-light);
+  outline-offset: 2px;
+}
+
 /* --------------------------------------------------------------------------
    SEÇÃO 08 — RODAPÉ
    -------------------------------------------------------------------------- */
