@@ -401,7 +401,7 @@ img {
   align-items: center;
   justify-content: center;
   width: 100%;
-  margin-top: 8px;
+  margin-top: 14px;
 }
 
 .cakto-upsell-container > div {
@@ -415,18 +415,17 @@ cakto-upsell-buttons {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
   width: 100%;
 }
 
 cakto-upsell-accept {
-  display: block;
-  width: 100%;
+  display: none;
 }
 
 cakto-upsell-reject {
   display: inline-block;
-  margin-top: 4px;
+  margin-top: 2px;
   color: #d5d9e0;
   font-size: 0.925rem;
   line-height: 1.45;
@@ -449,9 +448,7 @@ cakto-upsell-reject button:hover {
 }
 
 .direct-checkout {
-  margin-top: 20px;
-  padding-top: 18px;
-  border-top: 1px solid var(--border-subtle);
+  margin-top: 4px;
 }
 
 .direct-checkout-link {
