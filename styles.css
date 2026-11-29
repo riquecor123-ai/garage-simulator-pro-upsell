@@ -460,21 +460,25 @@ cakto-upsell-reject button:hover {
   justify-content: center;
   width: 100%;
   max-width: 520px;
-  padding: 13px 20px;
+  padding: 16px 24px;
   border-radius: var(--radius-sm);
-  border: 1px solid rgba(15, 120, 101, 0.75);
-  background-color: rgba(15, 120, 101, 0.14);
+  border: 1px solid var(--accent-green);
+  background-color: var(--accent-green);
   color: #ffffff;
   font-family: var(--font-body);
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
   text-decoration: none;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 8px 22px rgba(15, 120, 101, 0.35);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
 }
 
 .direct-checkout-link:hover {
-  background-color: var(--accent-green);
-  border-color: var(--accent-green);
+  background-color: #138c76;
+  border-color: #138c76;
+  box-shadow: 0 10px 26px rgba(15, 120, 101, 0.45);
   transform: translateY(-1px);
 }
 
