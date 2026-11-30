@@ -473,59 +473,6 @@ img {
   color: var(--text-muted);
 }
 
-/* Container da integração oficial Cakto — mantém centralização e legibilidade no tema escuro */
-.cakto-upsell-container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  margin-top: 14px;
-}
-
-.cakto-upsell-container > div {
-  width: 100%;
-  max-width: 520px;
-  margin-inline: auto;
-  text-align: center;
-}
-
-cakto-upsell-buttons {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-}
-
-cakto-upsell-accept {
-  display: none;
-}
-
-cakto-upsell-reject {
-  display: inline-block;
-  margin-top: 2px;
-  color: #d5d9e0;
-  font-size: 0.925rem;
-  line-height: 1.45;
-  text-align: center;
-}
-
-cakto-upsell-reject a,
-cakto-upsell-reject button,
-cakto-upsell-reject span,
-cakto-upsell-reject p {
-  color: #d5d9e0 !important;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  transition: color 0.18s ease;
-}
-
-cakto-upsell-reject a:hover,
-cakto-upsell-reject button:hover {
-  color: #ffffff !important;
-}
-
 .direct-checkout {
   margin-top: 4px;
 }
