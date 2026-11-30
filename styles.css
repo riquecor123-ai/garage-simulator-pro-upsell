@@ -484,6 +484,42 @@ img {
   width: 100%;
 }
 
+.wiapy-fallback-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 16px 24px;
+  border-radius: 10px;
+  background-color: #00d769;
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(0, 215, 105, 0.28);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.wiapy-fallback-btn:hover {
+  background-color: #00b85a;
+  transform: translateY(-1px);
+}
+
+.wiapy-fallback-refusal {
+  display: inline-block;
+  margin-top: 14px;
+  color: #d5d9e0;
+  font-size: 0.925rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.18s ease;
+}
+
+.wiapy-fallback-refusal:hover {
+  color: #ffffff;
+}
+
 /* --------------------------------------------------------------------------
    SEÇÃO 08 — RODAPÉ
    -------------------------------------------------------------------------- */
