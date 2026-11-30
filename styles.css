@@ -473,41 +473,15 @@ img {
   color: var(--text-muted);
 }
 
-.direct-checkout {
-  margin-top: 4px;
-}
-
-.direct-checkout-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.wiapy-upsell-wrapper {
   width: 100%;
   max-width: 520px;
-  padding: 16px 24px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--accent-green);
-  background-color: var(--accent-green);
-  color: #ffffff;
-  font-family: var(--font-body);
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  text-decoration: none;
-  box-shadow: 0 8px 22px rgba(15, 120, 101, 0.35);
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  margin-inline: auto;
+  text-align: center;
 }
 
-.direct-checkout-link:hover {
-  background-color: #138c76;
-  border-color: #138c76;
-  box-shadow: 0 10px 26px rgba(15, 120, 101, 0.45);
-  transform: translateY(-1px);
-}
-
-.direct-checkout-link:focus-visible {
-  outline: 2px solid var(--accent-green-light);
-  outline-offset: 2px;
+#wiapy_upsell {
+  width: 100%;
 }
 
 /* --------------------------------------------------------------------------
